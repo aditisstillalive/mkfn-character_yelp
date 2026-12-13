@@ -10,9 +10,12 @@ import { join } from "node:path";
 const MAX_CHARS = 199; // the gate
 
 // Pass 1: eight habits, one generic role each (no existing game or brand).
+// Pass 2 (after re-reading the brief: "puts the star rating to work"): the
+// pick's hoarding habit now reaches the rating itself: one star given, the
+// other four "saved for an emergency" in his own words, thrown back at him.
 const DRAFTS: string[] = [
-  // RPG hero, hoarding consumables
-  "★☆☆☆☆ Died at the final boss holding 99 health potions. He was \"saving them for an emergency.\" I was on fire at 1 HP. He still has all 99.",
+  // RPG hero, hoarding consumables; the rating is hoarded too
+  "★☆☆☆☆ I died to the final boss carrying 99 health potions he was \"saving for an emergency.\" I was on fire at 1 HP. One star. Saving the other four for an emergency.",
   // character creator, then a helmet
   "★★☆☆☆ He spent three hours sculpting my cheekbones, then put me in a full helmet for the next 90. Nobody has seen my face. Not even me.",
   // stealth guard NPC, reloading
