@@ -15,7 +15,7 @@ const MAX_CHARS = 199; // the gate
 // other four "saved for an emergency" in his own words, thrown back at him.
 const DRAFTS: string[] = [
   // RPG hero, hoarding consumables; the rating is hoarded too
-  "★☆☆☆☆ I died to the final boss carrying 99 health potions he was \"saving for an emergency.\" I was on fire at 1 HP. One star. Saving the other four for an emergency.",
+  "★☆☆☆☆ I died to the final boss while carrying 99 health potions he was \"saving for an emergency.\" I was on fire at 1 HP. One star. Saving the other four for an emergency.",
   // character creator, then a helmet
   "★★☆☆☆ He spent three hours sculpting my cheekbones, then put me in a full helmet for the next 90. Nobody has seen my face. Not even me.",
   // stealth guard NPC, reloading
